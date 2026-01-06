@@ -1,0 +1,30 @@
+
+import { LevelData } from './types';
+
+export const LEVELS: LevelData[] = [
+  { id: 1, answer: "Jambu Batu", image: "/gambar1.jpg" },
+  { id: 2, answer: "Tangan Kesemutan", image: "/gambar2.jpg" },
+  { id: 3, answer: "Harga Pas", image: "/gambar3.jpg" },
+  { id: 4, answer: "Buku Cerita", image: "/gambar4.jpg" },
+  { id: 5, answer: "Tempat Makan", image: "/gambar5.jpg" },
+  { id: 6, answer: "Kucing Belang", image: "/gambar6.jpg" },
+  { id: 7, answer: "Pinjam Kemeja", image: "/gambar7.jpg" },
+  { id: 8, answer: "Minum Jamu", image: "/gambar8.jpg" },
+  { id: 9, answer: "Aku Sayang Ayah", image: "/gambar9.jpg" },
+  { id: 10, answer: "Jam Tangan", image: "/gambar10.jpg" },
+  { id: 11, answer: "Pisau Tajam", image: "/gambar11.jpg" },
+  { id: 12, answer: "Minta Uang", image: "/gambar12.jpg" },
+  { id: 13, answer: "Udang Rebus", image: "/gambar13.jpg" },
+  { id: 14, answer: "Tantangan Seru", image: "/gambar14.jpg" },
+  { id: 15, answer: "Mati Rasa", image: "/gambar15.jpg" },
+  { id: 16, answer: "Potongan Harga", image: "/gambar16.jpg" },
+  { id: 17, answer: "Sarung Bantal", image: "/gambar17.jpg" },
+  { id: 18, answer: "Tahi Lalat", image: "/gambar18.jpg" },
+  { id: 19, answer: "Obat Nyamuk", image: "/gambar19.jpg" },
+  { id: 20, answer: "Kambing Guling", image: "/gambar20.jpg" },
+  { id: 21, answer: "Alas Kaki", image: "/gambar21.jpg" },
+  { id: 22, answer: "Tenaga Listrik", image: "/gambar22.jpg" },
+  { id: 23, answer: "Iga Bakar", image: "/gambar23.jpg" },
+  { id: 24, answer: "Satu Jalan", image: "/gambar24.jpg" },
+  { id: 25, answer: "Daun Bayam", image: "/gambar25.jpg" },
+];
